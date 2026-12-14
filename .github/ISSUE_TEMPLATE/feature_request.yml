@@ -1,0 +1,57 @@
+name: Feature request
+description: Suggest something new or better
+title: "[Feature]: "
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion.
+
+        **Do not post personal data:** no passwords, codes, addresses, phone numbers, or private screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Jeeves Browser version
+      description: Found in Settings > About.
+      placeholder: "e.g. 1.109"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "e.g. Android 14"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the feature in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What problem does it solve for you?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How would you use it?
+      description: Walk through it step by step.
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. Then ...
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+    validations:
+      required: false
